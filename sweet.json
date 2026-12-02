@@ -4,12 +4,12 @@
         "maintainer": "Niranjan BR",
         "oem": "Xiaomi",
         "device": "Redmi Note 10 Pro / 10 Pro Max",
-        "filename": "voltage-6.3-sweet-20261112-0607-OFFICIAL.zip",
-        "download": "https://sourceforge.net/projects/voltage-os/files/sweet/voltage-6.3-sweet-20261112-0607-OFFICIAL.zip/download",
-        "timestamp": 1794463132,
-        "md5": "9741dea05a80af6cbb144ab30198e306",
-        "size": 1844613521,
-        "version": "6.3"
+        "filename": "voltage-6.4-sweet-20261202-1242-OFFICIAL.zip",
+        "download": "https://sourceforge.net/projects/fox-builds/files/WIP/sweet/voltage-6.4-sweet-20261202-1242-OFFICIAL.zip/download",
+        "timestamp": 1796213046,
+        "md5": "5761fce2a109df6e9b9802765c047950",
+        "size": 1847257106,
+        "version": "6.4"
     }
   ]
 }

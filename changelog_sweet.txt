@@ -1,4 +1,8 @@
 VoltageOS 6.3
+Build Date: 02/12/2026
+- OTA test
+
+VoltageOS 6.3
 Build Date: 13/11/2026
 - Use QCOM implementation for audio effects
 - Fix mic issues in apps like WhatsApp
